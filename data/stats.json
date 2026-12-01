@@ -154,11 +154,11 @@
             },
             "referrer": {}
         },
-        "forks": 271,
+        "forks": 272,
         "totals": {
             "clones": {
-                "count": 125244,
-                "unique": 44420
+                "count": 125573,
+                "unique": 44561
             }
         },
         "2023-05-18": {
@@ -54910,6 +54910,69 @@
                     "unique": 1
                 }
             }
+        },
+        "2026-11-29": {
+            "traffic": {
+                "count": 56,
+                "unique": 37
+            },
+            "clones": {
+                "count": 257,
+                "unique": 90
+            },
+            "referrer": {}
+        },
+        "2026-11-30": {
+            "traffic": {
+                "count": 84,
+                "unique": 57
+            },
+            "clones": {
+                "count": 72,
+                "unique": 51
+            },
+            "referrer": {
+                "Google": {
+                    "count": 177,
+                    "unique": 144
+                },
+                "specterops.io": {
+                    "count": 61,
+                    "unique": 45
+                },
+                "academy.hackthebox.com": {
+                    "count": 50,
+                    "unique": 47
+                },
+                "github.com": {
+                    "count": 42,
+                    "unique": 36
+                },
+                "DuckDuckGo": {
+                    "count": 24,
+                    "unique": 13
+                },
+                "Bing": {
+                    "count": 9,
+                    "unique": 8
+                },
+                "search.brave.com": {
+                    "count": 8,
+                    "unique": 8
+                },
+                "teams.public.onecdn.static.microsoft": {
+                    "count": 4,
+                    "unique": 3
+                },
+                "reddit.com": {
+                    "count": 3,
+                    "unique": 3
+                },
+                "Yahoo": {
+                    "count": 1,
+                    "unique": 1
+                }
+            }
         }
     },
     "Ghostwriter_CLI": {
@@ -55070,8 +55133,8 @@
         "forks": 7,
         "totals": {
             "clones": {
-                "count": 5266,
-                "unique": 3157
+                "count": 5275,
+                "unique": 3164
             }
         },
         "2023-05-18": {
@@ -82993,6 +83056,37 @@
                     "unique": 3
                 }
             }
+        },
+        "2026-11-29": {
+            "traffic": {
+                "count": 0,
+                "unique": 0
+            },
+            "clones": {
+                "count": 6,
+                "unique": 4
+            },
+            "referrer": {}
+        },
+        "2026-11-30": {
+            "traffic": {
+                "count": 2,
+                "unique": 2
+            },
+            "clones": {
+                "count": 3,
+                "unique": 3
+            },
+            "referrer": {
+                "Google": {
+                    "count": 4,
+                    "unique": 4
+                },
+                "github.com": {
+                    "count": 4,
+                    "unique": 3
+                }
+            }
         }
     },
     "mythic_sync": {
@@ -83109,8 +83203,8 @@
         "forks": 10,
         "totals": {
             "clones": {
-                "count": 1882,
-                "unique": 1461
+                "count": 1893,
+                "unique": 1471
             }
         },
         "2023-05-18": {
@@ -108501,6 +108595,37 @@
                     "unique": 1
                 }
             }
+        },
+        "2026-11-29": {
+            "traffic": {
+                "count": 3,
+                "unique": 3
+            },
+            "clones": {
+                "count": 6,
+                "unique": 5
+            },
+            "referrer": {}
+        },
+        "2026-11-30": {
+            "traffic": {
+                "count": 4,
+                "unique": 4
+            },
+            "clones": {
+                "count": 5,
+                "unique": 5
+            },
+            "referrer": {
+                "github.com": {
+                    "count": 1,
+                    "unique": 1
+                },
+                "search.brave.com": {
+                    "count": 1,
+                    "unique": 1
+                }
+            }
         }
     },
     "cobalt_sync": {
@@ -108617,8 +108742,8 @@
         "forks": 11,
         "totals": {
             "clones": {
-                "count": 1313,
-                "unique": 1086
+                "count": 1317,
+                "unique": 1090
             }
         },
         "2023-05-18": {
@@ -132999,6 +133124,37 @@
                     "unique": 1
                 },
                 "github.com": {
+                    "count": 1,
+                    "unique": 1
+                }
+            }
+        },
+        "2026-11-29": {
+            "traffic": {
+                "count": 1,
+                "unique": 1
+            },
+            "clones": {
+                "count": 2,
+                "unique": 2
+            },
+            "referrer": {}
+        },
+        "2026-11-30": {
+            "traffic": {
+                "count": 6,
+                "unique": 3
+            },
+            "clones": {
+                "count": 2,
+                "unique": 2
+            },
+            "referrer": {
+                "github.com": {
+                    "count": 3,
+                    "unique": 2
+                },
+                "Bing": {
                     "count": 1,
                     "unique": 1
                 }
