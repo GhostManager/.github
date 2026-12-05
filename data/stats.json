@@ -157,8 +157,8 @@
         "forks": 272,
         "totals": {
             "clones": {
-                "count": 126557,
-                "unique": 44699
+                "count": 127295,
+                "unique": 44766
             }
         },
         "2023-05-18": {
@@ -55077,6 +55077,58 @@
                     "unique": 1
                 }
             }
+        },
+        "2026-12-03": {
+            "traffic": {
+                "count": 113,
+                "unique": 86
+            },
+            "clones": {
+                "count": 738,
+                "unique": 67
+            },
+            "referrer": {
+                "Google": {
+                    "count": 188,
+                    "unique": 155
+                },
+                "specterops.io": {
+                    "count": 55,
+                    "unique": 44
+                },
+                "academy.hackthebox.com": {
+                    "count": 53,
+                    "unique": 48
+                },
+                "github.com": {
+                    "count": 46,
+                    "unique": 34
+                },
+                "DuckDuckGo": {
+                    "count": 17,
+                    "unique": 8
+                },
+                "search.brave.com": {
+                    "count": 12,
+                    "unique": 11
+                },
+                "Bing": {
+                    "count": 8,
+                    "unique": 7
+                },
+                "reddit.com": {
+                    "count": 4,
+                    "unique": 3
+                },
+                "teams.public.onecdn.static.microsoft": {
+                    "count": 2,
+                    "unique": 2
+                },
+                "Yahoo": {
+                    "count": 1,
+                    "unique": 1
+                }
+            }
         }
     },
     "Ghostwriter_CLI": {
@@ -83231,6 +83283,26 @@
                     "unique": 3
                 }
             }
+        },
+        "2026-12-03": {
+            "traffic": {
+                "count": 6,
+                "unique": 6
+            },
+            "clones": {
+                "count": 0,
+                "unique": 0
+            },
+            "referrer": {
+                "Google": {
+                    "count": 4,
+                    "unique": 4
+                },
+                "github.com": {
+                    "count": 3,
+                    "unique": 2
+                }
+            }
         }
     },
     "mythic_sync": {
@@ -83347,8 +83419,8 @@
         "forks": 10,
         "totals": {
             "clones": {
-                "count": 1903,
-                "unique": 1480
+                "count": 1913,
+                "unique": 1485
             }
         },
         "2023-05-18": {
@@ -108806,6 +108878,22 @@
                     "unique": 1
                 }
             }
+        },
+        "2026-12-03": {
+            "traffic": {
+                "count": 5,
+                "unique": 5
+            },
+            "clones": {
+                "count": 10,
+                "unique": 5
+            },
+            "referrer": {
+                "Google": {
+                    "count": 1,
+                    "unique": 1
+                }
+            }
         }
     },
     "cobalt_sync": {
@@ -108922,8 +109010,8 @@
         "forks": 11,
         "totals": {
             "clones": {
-                "count": 1322,
-                "unique": 1095
+                "count": 1323,
+                "unique": 1096
             }
         },
         "2023-05-18": {
@@ -133369,6 +133457,22 @@
                 "github.com": {
                     "count": 4,
                     "unique": 2
+                }
+            }
+        },
+        "2026-12-03": {
+            "traffic": {
+                "count": 1,
+                "unique": 1
+            },
+            "clones": {
+                "count": 1,
+                "unique": 1
+            },
+            "referrer": {
+                "github.com": {
+                    "count": 3,
+                    "unique": 1
                 }
             }
         }
