@@ -157,8 +157,8 @@
         "forks": 272,
         "totals": {
             "clones": {
-                "count": 127649,
-                "unique": 44851
+                "count": 128150,
+                "unique": 44994
             }
         },
         "2023-05-18": {
@@ -55181,6 +55181,58 @@
                     "unique": 1
                 }
             }
+        },
+        "2026-12-05": {
+            "traffic": {
+                "count": 124,
+                "unique": 75
+            },
+            "clones": {
+                "count": 501,
+                "unique": 143
+            },
+            "referrer": {
+                "Google": {
+                    "count": 207,
+                    "unique": 175
+                },
+                "academy.hackthebox.com": {
+                    "count": 54,
+                    "unique": 49
+                },
+                "specterops.io": {
+                    "count": 49,
+                    "unique": 41
+                },
+                "github.com": {
+                    "count": 46,
+                    "unique": 34
+                },
+                "DuckDuckGo": {
+                    "count": 17,
+                    "unique": 8
+                },
+                "search.brave.com": {
+                    "count": 12,
+                    "unique": 10
+                },
+                "Bing": {
+                    "count": 6,
+                    "unique": 6
+                },
+                "reddit.com": {
+                    "count": 3,
+                    "unique": 2
+                },
+                "teams.public.onecdn.static.microsoft": {
+                    "count": 2,
+                    "unique": 2
+                },
+                "Yahoo": {
+                    "count": 1,
+                    "unique": 1
+                }
+            }
         }
     },
     "Ghostwriter_CLI": {
@@ -55341,8 +55393,8 @@
         "forks": 7,
         "totals": {
             "clones": {
-                "count": 5300,
-                "unique": 3175
+                "count": 5302,
+                "unique": 3177
             }
         },
         "2023-05-18": {
@@ -83375,6 +83427,26 @@
                     "unique": 2
                 }
             }
+        },
+        "2026-12-05": {
+            "traffic": {
+                "count": 6,
+                "unique": 4
+            },
+            "clones": {
+                "count": 2,
+                "unique": 2
+            },
+            "referrer": {
+                "github.com": {
+                    "count": 3,
+                    "unique": 2
+                },
+                "Google": {
+                    "count": 2,
+                    "unique": 2
+                }
+            }
         }
     },
     "mythic_sync": {
@@ -83491,8 +83563,8 @@
         "forks": 10,
         "totals": {
             "clones": {
-                "count": 1919,
-                "unique": 1491
+                "count": 1920,
+                "unique": 1492
             }
         },
         "2023-05-18": {
@@ -108982,6 +109054,22 @@
                     "unique": 2
                 }
             }
+        },
+        "2026-12-05": {
+            "traffic": {
+                "count": 1,
+                "unique": 1
+            },
+            "clones": {
+                "count": 1,
+                "unique": 1
+            },
+            "referrer": {
+                "Google": {
+                    "count": 2,
+                    "unique": 2
+                }
+            }
         }
     },
     "cobalt_sync": {
@@ -109098,8 +109186,8 @@
         "forks": 11,
         "totals": {
             "clones": {
-                "count": 1325,
-                "unique": 1098
+                "count": 1326,
+                "unique": 1099
             }
         },
         "2023-05-18": {
@@ -133572,6 +133660,22 @@
             "clones": {
                 "count": 2,
                 "unique": 2
+            },
+            "referrer": {
+                "github.com": {
+                    "count": 3,
+                    "unique": 1
+                }
+            }
+        },
+        "2026-12-05": {
+            "traffic": {
+                "count": 1,
+                "unique": 1
+            },
+            "clones": {
+                "count": 1,
+                "unique": 1
             },
             "referrer": {
                 "github.com": {
